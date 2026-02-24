@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+*.env
+*.venv
+env/
+venv/
+nsl_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / model files (tracked via Git LFS)
+*.npy
+*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+nsl_env/
+__pycache__/
+*.pkl
